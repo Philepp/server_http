@@ -107,5 +107,7 @@ int main() {
         return 1;
     }
 
+    std::cout << "Code izmenen 2";
+
     return 0;
 }
